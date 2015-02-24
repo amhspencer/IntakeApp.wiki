@@ -1,4 +1,5 @@
 **Thing need to do:**
+
 Deliverables (due date: week 6’s section)
 
 Github public repo, all team members given push access
@@ -17,6 +18,7 @@ Put these on a page on the Github wiki called “Iteration 0 Deliverables”
 URL should look like https://github.com/<username>/<projectname>/wiki/Iteration-0-Deliverables
 
 
+***************** MISCS ****************
 
 User Story:
 
